@@ -19,9 +19,10 @@ Current achieved rates for message publishing are:
 # 2. Installation
 * Use apk file provided: https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
 
-# 3. Tutorials.
-
-# 4. Known usages.
+# 3. Tutorials
+ None for the moment.
+# 4. Known usages
+ [Lift riding tracks based robot, NCTU, Taiwan](https://www.youtube.com/watch?v=W7BJZPM_Xos)
 
 # 5. ROS API
 ## 5.1 tango_sensors_node
