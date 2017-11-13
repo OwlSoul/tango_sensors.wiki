@@ -2,7 +2,7 @@
 
 ## Application hangs, especially point cloud
 
-Avoid using this app on a low battery level, it will become unstable (due to Tango parts and network being unstable at low battery level). If your tablet is old, or charging, battery level may display wrong charge level, and as soon as you unplug the power it will shut up immediately due to no power left. This is normal.
+Usually happens on low battery (close to 0%). Avoid using this app on a low battery level, it will become unstable (due to Tango parts and network being unstable at low battery level). If your tablet is old, or charging, battery level may display wrong charge level, and as soon as you unplug the power it will shut up immediately due to no power left. This is normal.
 
 ## No connection to ROS issue
 
