@@ -33,30 +33,30 @@ This node is the core of the application, responsible for streaming tango sensor
 ## 5.1.1 Published Topics
 tango_sensors/tango_pose([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
 
-    Pose message from Tango pose estimation. Up to 100HZ.
+  Pose message from Tango pose estimation. Up to 100HZ.
 
-tango_sensors/point_cloud ([sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html))
+* ```tango_sensors/point_cloud``` ([sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html))
 
-    Point cloud data from Tango point cloud calculation. Up to 5HZ.
+  Point cloud data from Tango point cloud calculation. Up to 5HZ.
 
-/tango_sensors/tango_pose_pcl([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
+* ```/tango_sensors/tango_pose_pcl``` ([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
 
-    Pose when point cloud was taken, implemented since pose estimation is generally much higher than point cloud computation. Published simultaneously with tango_sensors/point_cloud
+  Pose when point cloud was taken, implemented since pose estimation is generally much higher than point cloud computation. Published simultaneously with tango_sensors/point_cloud
 
-/tango_sensors/tango_camera_color/compressed [sensor_msgs/CompressedImage](http://docs.ros.org/jade/api/sensor_msgs/html/msg/CompressedImage.html)
+* ```/tango_sensors/tango_camera_color/compressed``` ([sensor_msgs/CompressedImage](http://docs.ros.org/jade/api/sensor_msgs/html/msg/CompressedImage.html))
 
-    Color camera image, compressed to JPEG. Technically up to 30HZ, in practice about 10-18HZ, dependent on resolution.
+  Color camera image, compressed to JPEG. Technically up to 30HZ, in practice about 10-18HZ, dependent on resolution.
 
-/tango_sensors/tango_camera_color/camera_info [sensor_msgs/CameraInfo](http://docs.ros.org/api/sensor_msgs/html/msg/CameraInfo.html)
+* ```/tango_sensors/tango_camera_color/camera_info``` ([sensor_msgs/CameraInfo](http://docs.ros.org/api/sensor_msgs/html/msg/CameraInfo.html))
 
-    Color camera info message. Contains factory calibration with "rational_polynomial" distortion model. By default, frame_id is "/tango_sensors/color_camera".
+  Color camera info message. Contains factory calibration with "rational_polynomial" distortion model. By default, frame_id is "/tango_sensors/color_camera".
 
-/tango_sensors/tango_camera_fisheye/compressed [sensor_msgs/CompressedImage](http://docs.ros.org/jade/api/sensor_msgs/html/msg/CompressedImage.html)
+* ```/tango_sensors/tango_camera_fisheye/compressed``` ([sensor_msgs/CompressedImage](http://docs.ros.org/jade/api/sensor_msgs/html/msg/CompressedImage.html))
     
-    Fisheye camera image, compressed to JPEG. Technically up to 30HZ, in practice about 10-18HZ, dependent on resolution.
+  Fisheye camera image, compressed to JPEG. Technically up to 30HZ, in practice about 10-18HZ, dependent on resolution.
 
-/tango_sensors/tango_camera_fisheye/camera_info [sensor_msgs/CameraInfo](http://docs.ros.org/api/sensor_msgs/html/msg/CameraInfo.html)
+* ```/tango_sensors/tango_camera_fisheye/camera_info``` ([sensor_msgs/CameraInfo](http://docs.ros.org/api/sensor_msgs/html/msg/CameraInfo.html))
 
-    Fisheye camera info message. Contains factory calibration with "equidistant" distortion model (unsupported by ROS). By default, frame_id is "/tango_sensors/fisheye_camera".
+  Fisheye camera info message. Contains factory calibration with "equidistant" distortion model (unsupported by ROS). By default, frame_id is "/tango_sensors/fisheye_camera".
 
     
