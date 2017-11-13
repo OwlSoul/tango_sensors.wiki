@@ -30,10 +30,15 @@ Current achieved rates for message publishing are:
 # 5. ROS API
 ## 5.1 tango_sensors_node
 This node is the core of the application, responsible for streaming tango sensors data to ROS.
-## 5.1.1 Published Topics
-tango_sensors/tango_pose([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
+### 5.1.1 Published Topics
+
+### Tango Pose
+
+* ```tango_sensors/tango_pose```([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
 
   Pose message from Tango pose estimation. Up to 100HZ.
+
+### Tango Point Cloud
 
 * ```tango_sensors/point_cloud``` ([sensor_msgs/PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html))
 
@@ -42,6 +47,8 @@ tango_sensors/tango_pose([geometry_msgs/PoseStamped](http://docs.ros.org/api/geo
 * ```/tango_sensors/tango_pose_pcl``` ([geometry_msgs/PoseStamped](http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html))
 
   Pose when point cloud was taken, implemented since pose estimation is generally much higher than point cloud computation. Published simultaneously with tango_sensors/point_cloud
+
+### Tango Cameras
 
 * ```/tango_sensors/tango_camera_color/compressed``` ([sensor_msgs/CompressedImage](http://docs.ros.org/jade/api/sensor_msgs/html/msg/CompressedImage.html))
 
@@ -59,4 +66,15 @@ tango_sensors/tango_pose([geometry_msgs/PoseStamped](http://docs.ros.org/api/geo
 
   Fisheye camera info message. Contains factory calibration with "equidistant" distortion model (unsupported by ROS). By default, frame_id is "/tango_sensors/fisheye_camera".
 
+### 5.1.2 Subscribed Topics
+* ```/tango_sensors/reset_pose``` ([std_msgs/Empty](http://docs.ros.org/api/std_msgs/html/msg/Empty.html))
+
+  Publishing an empty message to this topic will reset Tango Pose.
+
+### 5.1.3 Services
+  No services being provided.
+
+### 5.1.4 Parameters
+
+### 5.1.5 Provided tf Transforms
     
