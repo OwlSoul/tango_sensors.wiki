@@ -182,7 +182,7 @@ Please, note that there are also ROI parameters left, but they are generally ign
    This transform will be equal to Pose estimation at the moment when Point Cloud is available.
    Published as static transform.
 
-```tango_sensors/odom → tango_sensors/base_link/point_cloud```
+```tango_sensors/base_link/pcl → tango_sensors/base_link/point_cloud```
 
    This is an additional transform to apply to Point Cloud. By default it has no translation and the following orientation: [0.5, 0.5, 0.5, 0.5]. You can set this transform in corresponding section (PCL Transform) of the app.
     
