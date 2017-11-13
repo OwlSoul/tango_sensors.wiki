@@ -28,5 +28,6 @@ If you point the tablet to a wall while it is completely parallel to such wall, 
 
 Note that the "plane" formed by points is perpendicular to the pose estimation, while pose estimation points slightly down. This is the position when your camera is looking directly at the wall.
 
-## Fisheye camera is not working.
-There's a chance Fisheye camera will not work due to API version. According to [tango_ros_streamer](http://wiki.ros.org/tango_ros_streamer) page, they state that "Camera info of the Tango device fisheye camera. The fisheye camera data is not available on devices with API level > 23. This topic is therefore not advertised for these devices". This is not tested with "tango_sensors" app.
+## Fisheye camera is not working
+
+There's a chance Fisheye camera will not work due to API version. According to [tango_ros_streamer](http://wiki.ros.org/tango_ros_streamer) page, they state that "Camera info of the Tango device fisheye camera. The fisheye camera data is not available on devices with API level > 23. This topic is therefore not advertised for these devices". This is not tested with "tango_sensors" app, and never encountered on two Yellowstone tablets with Kitkat Android used in testing.
