@@ -18,6 +18,7 @@ Current achieved rates for message publishing are:
 
 # 2. Installation
 * Use apk file provided: 
+
   https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
 
 # 3. Tutorials
