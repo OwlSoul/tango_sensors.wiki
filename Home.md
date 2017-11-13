@@ -13,6 +13,6 @@ https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.
 
 * [ROS Package definition](https://github.com/YuryXW/tango_sensors/wiki/ROS:-Package-description)
 
-* [Troubleshooting and Bugs](https://github.com/YuryXW/tango_sensors/wiki/Troubleshooting-and-bugs)
-
 * [Tutorial: RVIZ tango_sensors](https://github.com/YuryXW/tango_sensors/wiki/Tutorial:-RVIZ-tango_sensors)
+
+* [Troubleshooting and Bugs](https://github.com/YuryXW/tango_sensors/wiki/Troubleshooting-and-bugs)
