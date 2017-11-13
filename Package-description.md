@@ -23,7 +23,7 @@ Current achieved rates for message publishing are:
  None for the moment.
 # 4. Known usages
 
- [Lift riding tracks based robot, Assistive Robotics Group, NCTU, Taiwan](https://www.youtube.com/watch?v=W7BJZPM_Xos)
+* [Lift riding tracks based robot, Assistive Robotics Group, NCTU, Taiwan](https://www.youtube.com/watch?v=W7BJZPM_Xos)
 
 # 5. ROS API
 ## 5.1 tango_sensors_node
