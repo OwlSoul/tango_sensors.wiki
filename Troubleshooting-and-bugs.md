@@ -1,1 +1,12 @@
-STUUUUUFF
+# Known issues
+
+## Application hangs, especially point cloud.
+
+Avoid using this app on a low battery level, it will become unstable (due to Tango parts and network being unstable at low battery level). If your tablet is old, or charging, battery level may display wrong charge level, and as soon as you unplug the power it will shut up immediately due to no power left. This is normal.
+
+## No connection to ROS issue.
+
+App will not tell you if it didn't connect to ROS Master or not, use ROS tools to check this. Technically this is a feature (we needed this to be able to use the app even if ROS Master is down). Also, if ROS Master will become unreachable, app will not automatically reconnect. App cannot be it's own ROS master as well. Check if tablet is seen and messages arrive on the ROS side to ensure everything works properly.
+
+## Point cloud is shaking when tablet turns, not smooth like in "ros_tango_streamer".
+When point cloud is published, a corresponding transform which equals the pose a the moment point cloud is available being published. No Iterative Closest Point filtering or similar algorithms are implemented, data is raw. You may ignore transforms completely and build your own processing algorithm in ROS, tablet does noting anyway, and ALL transforms published are for demonstration purposes only.
