@@ -22,7 +22,7 @@ Current achieved rates for message publishing are:
   https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
 
 # 3. Tutorials
-  [Using RVIZ with tango_sensors](https://github.com/YuryXW/tango_sensors/wiki/Tutorial:-RVIZ-tango_sensors) 
+* [Using RVIZ with tango_sensors](https://github.com/YuryXW/tango_sensors/wiki/Tutorial:-RVIZ-tango_sensors) 
 
 # 4. Known usages
 
