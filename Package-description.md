@@ -17,7 +17,8 @@ Current achieved rates for message publishing are:
 * Up to 30 HZ for both images, but generally lower, heavily dependent on resolution you've chosen. For 320x240 image publish rate is about 15-18HZ. All images are being compressed to JPEG before publishing. Using all sensors together will reduce publish rate for about 50% on WiFi.
 
 # 2. Installation
-* Use apk file provided: https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
+* Use apk file provided: 
+  https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
 
 # 3. Tutorials
  None for the moment.
