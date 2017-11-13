@@ -7,7 +7,7 @@ To install this app, simply use APK file provided:
 
 https://github.com/YuryXW/tango_sensors/blob/master/release/tango_sensors-debug.apk?raw=true
 
-##Contents:
+## Contents:
 
 * [Building tango sensors from source](https://github.com/YuryXW/tango_sensors/wiki/Building-tango_sensors-package-from-source)
 
