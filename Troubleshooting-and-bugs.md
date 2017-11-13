@@ -23,3 +23,7 @@ No area learning or drift correction are being implemented. App is designed to p
 ## Point cloud transformation issue
 
 If you point the tablet to a wall while it is completely parallel to such wall, and the plane formed by point cloud is not perpendicular to the pose. In Yellowstone tablet, camera is being tilted compared to back tablet surface, so when you're pointing your tablet to a wall, camera is not perpendicular to it. Since this app supplies raw data with some transformations, you can switch on point cloud and pose estimation, and look in RVIZ when the "wall" plane will be perpendicular to the pose vector, this is when your camera, not tablet, is pointing to a wall perpendicularly. Do not forget about this issue when you're working with Tango.
+
+![Tango is "looking" at the wall](https://github.com/YuryXW/tango_sensors/blob/master/docs/images/img_rviz_04.png)
+
+Note that the "plane" formed by points is perpendicular to the pose estimation, while pose estimation points slightly down. This is the position when your camera is looking directly at the wall.
