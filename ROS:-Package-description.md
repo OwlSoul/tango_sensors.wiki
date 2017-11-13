@@ -83,13 +83,85 @@ If there is no parameter on ROS Server, last saved preference in the app will be
 Finally, if there's no parameter on ROS Server and no saved preferences, default values apply.
 
 ### Tango Pose Estimation
+
 ```/tango_sensors/tango_pose/enabled``` (boolean, default: false)
 
    True to enable Tango Pose Estimation.
 
-```/tango_sensors/tango_pose/sleep``` (int, default: 50)
+```/tango_sensors/tango_pose/sleep``` (int, default: 0)
    
-   Period to wait after publishing Pose message, use this to control the frequency of publisher.
+   Period to wait after publishing Pose message, use this to control the publish rate.
+
+### Tango Point Cloud
+
+```/tango_sensors/point_cloud/enabled``` (boolean, default: false)
+
+  True to enable Tango Point Cloud calculation.
+
+```/tango_sensors/point_cloud/sleep``` (int, default: 0)
+   
+  Period to wait after publishing Point Cloud message, use this to control the publish rate.
+
+### Tango Cameras
+
+```/tango_sensors/tango_camera_color/enabled``` (boolean, default: false)
+
+  True to enable Tango color camera.
+  
+```/tango_sensors/tango_camera_color/sleep``` (int, default: 0)
+
+  Period to wait after publishing Color Camera message, use this to control the publish rate.
+
+```/tango_sensors/tango_camera_color/width``` (int, default: 320)
+
+  Color camera image width.
+
+```/tango_sensors/tango_camera_color/height``` (int, default: 240)
+
+  Color camera image height.
+
+```/tango_sensors/tango_camera_color/quality``` (int, default: 80)
+
+  Color camera JPEG compression quality.
+
+```/tango_sensors/tango_camera_fisheye/enabled``` (boolean, default: false)
+
+  True to enable Tango color camera.
+  
+```/tango_sensors/tango_camera_fisheye/sleep``` (int, default: 0)
+
+  Period to wait after publishing Color Camera message, use this to control the publish rate.
+
+```/tango_sensors/tango_camera_fisheye/width``` (int, default: 320)
+
+  Color camera image width.
+
+```/tango_sensors/tango_camera_fisheye/height``` (int, default: 240)
+
+  Color camera image height.
+
+```/tango_sensors/tango_camera_fisheye/quality``` (int, default: 80)
+
+  Color camera JPEG compression quality.
+
+Please, note that there are also ROI parameters left, but they are generally ignored:
+
+```/tango_sensors/tango_camera_color/roi/bottom```
+
+```/tango_sensors/tango_camera_color/roi/left```
+
+```/tango_sensors/tango_camera_color/roi/right```
+
+```/tango_sensors/tango_camera_color/roi/top```
+
+```/tango_sensors/tango_camera_fisheye/roi/bottom```
+
+```/tango_sensors/tango_camera_fisheye/roi/left```
+
+```/tango_sensors/tango_camera_fisheye/roi/right```
+
+```/tango_sensors/tango_camera_fisheye/roi/top```
+
 
 ### 5.1.5 Provided tf Transforms
     
