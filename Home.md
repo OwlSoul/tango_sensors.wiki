@@ -1,3 +1,11 @@
-Welcome to the tango_sensors wiki!
+The "tango_sensors" is a ROS package designed to stream raw data from Tango enabled devices to ROS (Robotic Operating System). Application uses only standard ROS messages and thus does not require any software installed on your robot,
+thus only installation on your Tango device is necessary.
 
-CONTENTS
+Contents:
+* [Building tango sensors from source](https://github.com/YuryXW/tango_sensors/wiki/Building-tango_sensors-package-from-source)
+
+* [ROS Package definition](https://github.com/YuryXW/tango_sensors/wiki/ROS:-Package-description)
+
+* [Troubleshooting and Bugs](https://github.com/YuryXW/tango_sensors/wiki/Troubleshooting-and-bugs)
+
+* [Tutorial: RVIZ tango_sensors](https://github.com/YuryXW/tango_sensors/wiki/Tutorial:-RVIZ-tango_sensors)
