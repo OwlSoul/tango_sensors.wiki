@@ -19,3 +19,7 @@ Try to avoid using this app with WiFi connection if you need maximum publish rat
 ## Notes about Pose estimation
 
 No area learning or drift correction are being implemented. App is designed to provide raw data only, no Tango SLAM capabilities included. In case you need drift correction option, please leave a message on [Github](https://github.com/YuryXW/tango_sensors/issues/new), it's easy to add.
+
+## Point cloud transformation issue
+
+If you point the tablet to a wall while it is completely parallel to such wall, and the plane is not perpendicular to the pose. In Yellowstone tablet, camera is being tilted compared to back tablet surface, so when you're pointing your tablet to a wall, camera is not perpendicular to it. Since this app supplies raw data with some transformations, you can switch on point cloud and pose estimation, and look in RVIZ when the "wall" plane will be perpendicular to the pose vector, this is when your camera, not tablet, is pointing to a wall perpendicularly. Do not forget about this issue when you're working with Tango.
