@@ -77,5 +77,14 @@ This node is the core of the application, responsible for streaming tango sensor
 
 ### 5.1.4 Parameters
 
+There is a strong hierarchy of parameters:
+First, if there is a parameter on ROS Server, this parameter will be applied.
+If there is no parameter on ROS Server, last saved preference in the app will be used.
+Finally, if there's no parameter on ROS Server and no saved preferences, default values apply.
+
+### Tango Pose Estimation
+```/tango_sensors/tango_pose/enabled (boolean, default: true)```
+  
+
 ### 5.1.5 Provided tf Transforms
     
