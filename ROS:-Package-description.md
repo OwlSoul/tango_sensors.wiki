@@ -186,3 +186,11 @@ Please, note that there are also ROI parameters left, but they are generally ign
 
    This is an additional transform to apply to Point Cloud. By default it has no translation and the following orientation: [0.5, 0.5, 0.5, 0.5]. You can set this transform in corresponding section (PCL Transform) of the app.
     
+## 6. Troubleshooting and bugs.
+
+All known, fixed and existing problems with this problems are described and discussed in a separate document:
+[Troubleshooting and Bugs](https://github.com/YuryXW/tango_sensors/wiki/Troubleshooting-and-bugs).
+
+Please, feel free to use [Github](https://github.com/YuryXW/tango_sensors/issues/new) to report any bug, it will be much appreciated. However, since I do not own Tango Device, there might be a large delay in fixing any issue found.
+
+Feel free to use parts of the source code for your own apps as well.
