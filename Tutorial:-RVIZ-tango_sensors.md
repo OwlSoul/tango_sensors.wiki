@@ -28,6 +28,7 @@ You can check if all topics are being displayed, and check if messages arrive (d
 !["rostopic hz tango_sensors/tango_pose" result](https://github.com/YuryXW/tango_sensors/blob/master/docs/images/img_rostopic_hz_pcl.png)
 
 3. Launch rviz.
+
 ```ubuntu@ubuntu:~ rviz```
 
 Add topic "by topic", all of them: both camera images, point_cloud, tango_pose and tango_pose_pcl (pose published with point cloud). Move around with your tango, see how it works.
