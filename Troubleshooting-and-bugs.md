@@ -14,7 +14,7 @@ When point cloud is published, a corresponding transform which equals the pose a
 
 ## Publishing rate gradually reduced
 
-Try to avoid using this app with WiFi connection if you need maximum publish rate, using USB tethering is the best option.
+Try to avoid using this app with WiFi connection if you need maximum publish rate, using USB tethering is the best option. Publishing color camera images at max resolution will "eat" even USB tethering connection, and don't forget and underestimate Point Cloud data, which may take more than 5 MB/s when it detects a lot of points. Reduce publishing rate in the app when possible by setting a delay after send (can be done for all Tango-related sensors).
 
 ## Notes about Pose estimation.
 
