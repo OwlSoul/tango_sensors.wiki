@@ -184,6 +184,5 @@ Please, note that there are also ROI parameters left, but they are generally ign
 
 ```tango_sensors/base_link/point_cloud```
 
-   This is an additional transform to apply to Point Cloud. By default it has no translation and [0.5, 0.5, 0.5, 0.5]
-   orientation. You can set this transform in corresponding section (PCL Transform) in the app.
+   This is an additional transform to apply to Point Cloud. By default it has no translation and the following orientatiion: [0.5, 0.5, 0.5, 0.5]. You can set this transform in corresponding section (PCL Transform) in the app.
     
