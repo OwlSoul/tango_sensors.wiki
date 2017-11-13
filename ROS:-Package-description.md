@@ -83,8 +83,13 @@ If there is no parameter on ROS Server, last saved preference in the app will be
 Finally, if there's no parameter on ROS Server and no saved preferences, default values apply.
 
 ### Tango Pose Estimation
-```/tango_sensors/tango_pose/enabled (boolean, default: true)```
-  
+```/tango_sensors/tango_pose/enabled``` (boolean, default: false)
+
+   True to enable Tango Pose Estimation.
+
+```/tango_sensors/tango_pose/sleep``` (int, default: 50)
+   
+   Period to wait after publishing Pose message, use this to control the frequency of publisher.
 
 ### 5.1.5 Provided tf Transforms
     
