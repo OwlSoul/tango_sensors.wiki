@@ -164,4 +164,26 @@ Please, note that there are also ROI parameters left, but they are generally ign
 
 
 ### 5.1.5 Provided tf Transforms
+
+```map → tango_sensors/odom```
+
+   Transform between world frame and odom frame, base frame for tango_sensors. Published as static transform.
+   You can set this transform using corresponding section (Pose Transform) in "tango_sensors" app.
+   By default there is no transformation between these two nodes.
+   Published as static transform.
+
+```tango_sensors/odom → tango_sensors/base_link```
+
+   This transform will be equal to current Pose estimation.
+   Published as static transform.
+
+```tango_sensors/odom → tango_sensors/base_link/pcl```
+
+   This transform will be equal to Pose estimation at the moment when Point Cloud is available.
+   Published as static transform.
+
+```tango_sensors/base_link/point_cloud```
+
+   This is an additional transform to apply to Point Cloud. By default it has no translation and [0.5, 0.5, 0.5, 0.5]
+   orientation. You can set this transform in corresponding section (PCL Transform) in the app.
     
