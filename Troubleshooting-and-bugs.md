@@ -16,6 +16,6 @@ When point cloud is published, a corresponding transform which equals the pose a
 
 Try to avoid using this app with WiFi connection if you need maximum publish rate, using USB tethering is the best option. Publishing color camera images at max resolution will "eat" even USB tethering connection, and don't forget and underestimate Point Cloud data, which may take more than 5 MB/s when it detects a lot of points. Reduce publishing rate in the app when possible by setting a delay after send (can be done for all Tango-related sensors).
 
-## Notes about Pose estimation.
+## Notes about Pose estimation
 
-No area learning or drift correction being implemented. App is designed to provide raw data only, no Tango SLAM capabilities included. In case you need drift correction option, please leave a message on [Github](https://github.com/YuryXW/tango_sensors/issues/new), it's easy to add.
+No area learning or drift correction are being implemented. App is designed to provide raw data only, no Tango SLAM capabilities included. In case you need drift correction option, please leave a message on [Github](https://github.com/YuryXW/tango_sensors/issues/new), it's easy to add.
