@@ -22,5 +22,5 @@ You can check if all topics are being displayed, and check if messages arrive (d
 3. Launch rviz.
 ```ubuntu@ubuntu:~ rviz```
 
-Add topic "by topic", all of them: color camera, fisheye camera, point cloud, pose and pose_pcl (pose published with point cloud). Move around with your tango, see how it works. Basically, this is it.
+Add topic "by topic", all of them: both camera images, point_cloud, tango_pose and pose_pcl (pose published with point cloud). Move around with your tango, see how it works. Basically, this is it.
 
