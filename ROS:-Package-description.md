@@ -5,6 +5,8 @@ This package wraps tango_sensors application.
 * License: MIT
 * Source: https://github.com/YuryXW/tango_sensors
 
+![Application interface](https://github.com/YuryXW/tango_sensors/blob/master/docs/images/img_app_dashboard_a.png)
+
 # 1. App Summary
 
 Tango Sensors is an Android application designed to publish Tango related data to ROS. It is tested and is guaranteed to work only on Yellowstone tablet with Kit-Kat Android. App is using only standard ROS messages, thus no additional software is required. Supported sensors are Pose, Point Cloud and both cameras (color and fisheye). 
