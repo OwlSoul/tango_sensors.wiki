@@ -4,6 +4,7 @@ This package wraps tango_sensors application.
 * Author: Yury D.
 * License: MIT
 * Source: https://github.com/YuryXW/tango_sensors
+* Tested on: ROS Indigo, ROS Kinetic
 
 ![Application interface](https://github.com/YuryXW/tango_sensors/blob/master/docs/images/img_app_dashboard_a.png)
 
