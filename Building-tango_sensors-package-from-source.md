@@ -1,3 +1,1 @@
-Nope, this is not ready yet. To prevent losing your sanity, please use apk file.
-
-Will be finished after [Dec 15 2017]
+To prevent losing your sanity, please use apk file. Project will not evolve any further due to closing of Tango by Google.
