@@ -18,7 +18,7 @@ Try to avoid using this app with WiFi connection if you need maximum publish rat
 
 ## Notes about Pose estimation
 
-No area learning or drift correction are being implemented. App is designed to provide raw data only, no Tango SLAM capabilities included. In case you need drift correction option, please leave a message on [Github](https://github.com/YuryXW/tango_sensors/issues/new), it's easy to add.
+No area learning or drift correction are being implemented. App is designed to provide raw data only, no Tango SLAM capabilities included.
 
 ## Point cloud transformation issue
 
